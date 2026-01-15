@@ -1,0 +1,515 @@
+/* ============================================
+   Footer Styles - KaraïbeVape
+   ============================================ */
+
+#main-footer {
+    background: linear-gradient(135deg, var(--color-primary-navy) 0%, var(--color-navy-dark) 100%);
+    color: var(--color-white);
+    margin-top: 0;
+}
+
+/* Footer Content */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-2xl);
+    padding: var(--spacing-3xl) 0;
+}
+
+/* ============================================
+   Footer Sections
+   ============================================ */
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+/* Logo Section */
+.footer-logo {
+    cursor: pointer;
+    position: relative;
+}
+
+.footer-logo img {
+    height: 120px;
+    width: auto;
+    margin-bottom: var(--spacing-md);
+    filter: brightness(0) invert(1);
+    transition: all 0.3s ease;
+}
+
+.footer-logo:hover img {
+    transform: scale(1.2);
+    filter: brightness(0) invert(1) drop-shadow(0 0 20px #4ECDC4) drop-shadow(0 0 10px #FFB627);
+}
+
+.footer-description {
+    color: var(--color-light-gray);
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-lg);
+}
+
+/* ============================================
+   Social Links
+   ============================================ */
+.social-links {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+    transition: all var(--transition-base);
+}
+
+.social-link:hover {
+    background: linear-gradient(135deg, var(--color-primary-turquoise), var(--color-accent-orange));
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.social-link svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* ============================================
+   Footer Titles
+   ============================================ */
+.footer-title {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-white);
+    margin-bottom: var(--spacing-md);
+    position: relative;
+    padding-bottom: var(--spacing-sm);
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--color-primary-turquoise), var(--color-accent-orange));
+}
+
+/* ============================================
+   Footer Links
+   ============================================ */
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.footer-links li a {
+    color: var(--color-light-gray);
+    font-size: var(--font-size-sm);
+    transition: all var(--transition-fast);
+    display: inline-block;
+}
+
+.footer-links li a:hover {
+    color: var(--color-primary-turquoise);
+    padding-left: var(--spacing-sm);
+}
+
+/* ============================================
+   Footer Contact
+   ============================================ */
+.footer-contact {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    color: var(--color-light-gray);
+    font-size: var(--font-size-sm);
+}
+
+.footer-contact li svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--color-primary-turquoise);
+}
+
+.footer-contact li span {
+    flex: 1;
+}
+
+/* ============================================
+   Payment Methods
+   ============================================ */
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.payment-card {
+    aspect-ratio: 1.586;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    border-radius: 8px;
+    padding: 8px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transform: rotate(45deg);
+}
+
+.payment-card:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(78, 205, 196, 0.3);
+}
+
+.payment-card-inner {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* CB Card */
+.payment-card .payment-card-chip {
+    width: 20px;
+    height: 16px;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    border-radius: 3px;
+    position: relative;
+}
+
+.payment-card .payment-card-chip::before {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    right: 3px;
+    bottom: 3px;
+    background: linear-gradient(135deg, #FFE55C, #FFB347);
+    border-radius: 2px;
+}
+
+.payment-card .payment-card-brand {
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    text-align: right;
+}
+
+/* Visa Card */
+.payment-card.visa {
+    background: linear-gradient(135deg, #1434CB 0%, #1A1F71 100%);
+}
+
+.payment-card.visa .payment-card-brand {
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    align-self: center;
+    font-style: italic;
+}
+
+/* Mastercard */
+.payment-card.mastercard {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+}
+
+.mc-circles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    position: relative;
+}
+
+.mc-circle {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.mc-circle.red {
+    background: #EB001B;
+    left: calc(50% - 16px);
+}
+
+.mc-circle.orange {
+    background: #F79E1B;
+    left: calc(50% - 8px);
+}
+
+/* PayPal */
+.payment-card.paypal {
+    background: linear-gradient(135deg, #003087 0%, #009cde 100%);
+}
+
+.payment-card.paypal .payment-card-brand {
+    font-size: 13px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    align-self: center;
+    font-family: Verdana, sans-serif;
+}
+
+.payment-card.paypal .payment-card-brand span {
+    color: #009cde;
+}
+
+/* Payment Badges */
+.payment-badges {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.payment-badge {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    font-size: 12px;
+    color: var(--color-light-gray);
+}
+
+.payment-badge svg {
+    flex-shrink: 0;
+    color: var(--color-primary-turquoise);
+}
+
+/* ============================================
+   Footer Bottom
+   ============================================ */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: var(--spacing-xl) 0;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.copyright {
+    color: var(--color-gray);
+    font-size: var(--font-size-sm);
+    margin: 0;
+}
+
+/* Footer Legal Links */
+.footer-legal {
+    display: flex;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+
+.footer-legal a {
+    color: var(--color-gray);
+    font-size: var(--font-size-sm);
+    transition: color var(--transition-fast);
+}
+
+.footer-legal a:hover {
+    color: var(--color-primary-turquoise);
+}
+
+/* ============================================
+   Newsletter Section (optionnel pour plus tard)
+   ============================================ */
+.newsletter-section {
+    background: rgba(255, 255, 255, 0.05);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.newsletter-title {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.newsletter-description {
+    color: var(--color-light-gray);
+    margin-bottom: var(--spacing-lg);
+}
+
+.newsletter-form {
+    display: flex;
+    gap: var(--spacing-sm);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: var(--spacing-md);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-md);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+    font-size: var(--font-size-base);
+}
+
+.newsletter-input::placeholder {
+    color: var(--color-gray);
+}
+
+.newsletter-input:focus {
+    outline: none;
+    border-color: var(--color-primary-turquoise);
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.newsletter-btn {
+    padding: var(--spacing-md) var(--spacing-xl);
+    background: linear-gradient(135deg, var(--color-primary-turquoise), var(--color-turquoise-dark));
+    color: var(--color-white);
+    border: none;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.newsletter-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+/* Tablettes */
+@media (max-width: 992px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-xl);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    #main-footer {
+        margin-top: 0 !important;
+    }
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--spacing-md);
+    }
+    
+    .footer-legal {
+        justify-content: center;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+}
+
+/* Très petits écrans */
+@media (max-width: 480px) {
+    #main-footer {
+        margin-top: 0 !important;
+    }
+    .footer-section {
+        text-align: center;
+    }
+    
+    .footer-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .footer-contact li {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-legal {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+@keyframes footerFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer-section {
+    animation: footerFadeIn 0.6s ease-out forwards;
+}
+
+.footer-section:nth-child(1) { animation-delay: 0.1s; }
+.footer-section:nth-child(2) { animation-delay: 0.2s; }
+.footer-section:nth-child(3) { animation-delay: 0.3s; }
+.footer-section:nth-child(4) { animation-delay: 0.4s; }
+
+/* ============================================
+   Accessibilité
+   ============================================ */
+.footer-links a:focus,
+.social-link:focus,
+.footer-legal a:focus {
+    outline: 2px solid var(--color-primary-turquoise);
+    outline-offset: 4px;
+    border-radius: var(--radius-sm);
+}
